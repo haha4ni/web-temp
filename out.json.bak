@@ -690,7 +690,7 @@
     "track":"女孩你为何踮脚尖"
   },
   "VPAPMT2IR4c":{
-    "album":"不老梦",
+    "album":null,
     "albumArtist":null,
     "artist":"兰音Reine",
     "track":"不老梦"
@@ -5296,5 +5296,35 @@
     "albumArtist":null,
     "artist":"兰音Reine",
     "track":"求神呐"
+  },
+  "rUWxai42430":{
+    "album":null,
+    "albumArtist":null,
+    "artist":"程今",
+    "track":"敬 (熱血版)"
+  },
+  "nfiHibJ8Xt0":{
+    "album":null,
+    "albumArtist":null,
+    "artist":"兰音Reine",
+    "track":"回马枪"
+  },
+  "iVfLJJv2tQk":{
+    "album":null,
+    "albumArtist":null,
+    "artist":"兰音Reine",
+    "track":"赤伶"
+  },
+  "BV1bqkszVEhE":{
+    "album":null,
+    "albumArtist":null,
+    "artist":"兰音Reine",
+    "track":"我恨明月不照我"
+  },
+  "BV1Hu4y1g7VY":{
+    "album":null,
+    "albumArtist":null,
+    "artist":"折原露露",
+    "track":"自由自在"
   }
 }
